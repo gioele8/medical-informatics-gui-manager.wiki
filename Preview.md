@@ -11,7 +11,23 @@ Depending on the user's category you belong to you gain access to:
 2) Standard user page 
 
 # Administrator page
+## screenshot
+![first_page](https://github.com/gioele8/medical-informatics-gui-manager/blob/master/screenshots/admin_page.png)
 
+## intro 
+This section allows you to 
+1) Register a new user (can be admin or standard) 
+2) See the timestamps when user accessed to the platform
+3) Consult a calendar
+4) Send broadcast communications
+
+## calendar
+### screenshot 
+
+
+## broadcast message page
+###screenshot 
+![first_page](https://github.com/gioele8/medical-informatics-gui-manager/blob/master/screenshots/broadcast.png)
 
 # First page 
 ## screenshot
