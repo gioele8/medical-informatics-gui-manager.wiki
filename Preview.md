@@ -26,3 +26,6 @@ This section allows to select xml files related to ASL (Local Sanitary Company) 
 File ASL sottoscritta
    |-ASL1_Regione1.txt
 ```
+
+### output 
+The output will be stored into the project directory with the name ***reportSpeseAsl1.xml***
