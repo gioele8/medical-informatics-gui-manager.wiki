@@ -2,7 +2,7 @@ This page provides you a high level overview of the whole project. Pages of the 
 
 # Home page 
 ## screenshot 
-![home page + login](https://github.com/gioele8/medical-informatics-gui-manager/blob/master/screenshots/home_page_with_login.png)
+![home page + login](https://github.com/gioele8/medical-informatics-gui-manager/blob/master/screenshots/homepage_with_login.png)
 
 ## Intro
 This is the main page of the application. It allows to access the manager by entering your credentials. These are present into file ***utenti.txt*** and by providing the correct ID and correct password you'll be forwarded to the correct section. A nice voice-over claiming your name will drive you to it.  
