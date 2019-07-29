@@ -29,6 +29,15 @@ This section allows you to
 ###screenshot 
 ![first_page](https://github.com/gioele8/medical-informatics-gui-manager/blob/master/screenshots/broadcast.png)
 
+# Standard user page
+## Intro 
+Page devoted to statistics and reporting of hospital and ASLs (Local Health Company).
+Every button brings to a different page. Several statistics regarding patients and glucose pharmacokinetics modeling are done and showed in different plots. 
+Once again, a calendar and the broadcast chat can be accessed from this section. 
+
+### screenshot 
+![first_page](https://github.com/gioele8/medical-informatics-gui-manager/blob/master/screenshots/standard_user_page.png)
+
 # First page 
 ## screenshot
 ![first_page](https://github.com/gioele8/medical-informatics-gui-manager/blob/master/screenshots/first_page.png)
