@@ -1,7 +1,7 @@
 This page provides you a high level overview of the whole project. Pages of the GUI are here presented and discussed. 
 
 # First page 
-##screenshot
+## screenshot
 ![first_page](https://github.com/gioele8/medical-informatics-gui-manager/blob/master/screenshots/first_page.png)
 ## browse Osp...
 This section allows to select xml files related to hospital services coded with the DRG coding system. Thousands of services are stored in these files. A summary can be created by clicking 'crea report spese ospedali' after having loaded the hospital report. 
